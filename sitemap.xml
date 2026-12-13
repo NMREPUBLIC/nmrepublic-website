@@ -1,9 +1,43 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://nmrepublic.com/</loc>
     <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nmrepublic.com/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nmrepublic.com/ar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nmrepublic.com/"/>
     <image:image><image:loc>https://nmrepublic.com/img/hero-lantana-garden.jpg</image:loc></image:image>
     <image:image><image:loc>https://nmrepublic.com/img/design-garden-sea.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://nmrepublic.com/ar/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nmrepublic.com/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nmrepublic.com/ar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nmrepublic.com/"/>
+  </url>
+  <url>
+    <loc>https://nmrepublic.com/landscape-design/</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://nmrepublic.com/landscape-construction/</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://nmrepublic.com/irrigation-systems/</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://nmrepublic.com/plant-supply/</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://nmrepublic.com/green-walls/</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://nmrepublic.com/landscape-maintenance/</loc>
+    <lastmod>2026-12-13</lastmod>
   </url>
 </urlset>
