@@ -215,3 +215,7 @@ footer img{width:34px}
   .founder p{font-size:15px}
   .bar img{height:40px}
 }
+
+/* Visually hidden text for search engines and screen readers */
+.sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.hero h1.kicker{font:500 clamp(9px,1vw,12px)/1.4 var(--sans);letter-spacing:.26em;text-transform:uppercase;margin:0;white-space:nowrap}
